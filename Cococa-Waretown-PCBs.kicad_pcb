@@ -129,7 +129,7 @@
 	(footprint "EASYEDA2KICAD:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 		(layer "F.Cu")
 		(uuid "29169a8b-b0fe-4c9c-918c-fe855f8b835d")
-		(at 144.5 91)
+		(at 175.25 90.25)
 		(property "Reference" "R2"
 			(at 6.77 -24.395 0)
 			(layer "F.SilkS")
@@ -182,6 +182,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -404,7 +405,7 @@
 	(footprint "Battery:Battery_Panasonic_CR2032-HFN_Horizontal_CircularHoles"
 		(layer "F.Cu")
 		(uuid "375fea04-39a8-40d5-ad6d-5fd73cb09005")
-		(at 205.705 138.499878)
+		(at 192.5 124.5)
 		(descr "Panasonic CR-2032/HFN battery, https://industrial.panasonic.com/cdbs/www-data/pdf2/AAA4000/AAA4000D166.PDF")
 		(tags "battery CR-2032 coin cell")
 		(property "Reference" "BT1"
@@ -825,6 +826,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1089,6 +1091,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1460,6 +1463,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1974,7 +1978,7 @@
 	(footprint "EASYEDA2KICAD:RES-TH_BD2.3-L6.5-P10.50-D0.5"
 		(layer "F.Cu")
 		(uuid "f6808b5a-252a-4b19-b0fe-8db26180711b")
-		(at 159.5 91.45)
+		(at 189.5 90.25)
 		(property "Reference" "R1"
 			(at 0 -4 0)
 			(layer "F.SilkS")
@@ -2027,6 +2031,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2246,19 +2251,20 @@
 			)
 		)
 	)
-	(gr_line
-		(start 156.5 68)
-		(end 216 68)
+	(gr_arc
+		(start 156.5 73)
+		(mid 157.964466 69.464466)
+		(end 161.5 68)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "4fe79677-8f7b-4634-9874-cee1aed3bd73")
+		(uuid "9e245436-3346-4079-84fc-689fd97c8e3e")
 	)
 	(gr_line
-		(start 156.5 138.5)
-		(end 156.5 68)
+		(start 156.5 136.5)
+		(end 156.5 73)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2266,15 +2272,36 @@
 		(layer "Edge.Cuts")
 		(uuid "d85579ce-052a-4ec7-a8e3-847f5f8d53e5")
 	)
+	(gr_arc
+		(start 158.5 138.5)
+		(mid 157.085786 137.914214)
+		(end 156.5 136.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0bbde9c2-a7fc-45f8-8ff8-2bb0eaef9c68")
+	)
 	(gr_line
-		(start 156.5 138.5)
-		(end 216 138.5)
+		(start 158.5 138.5)
+		(end 214 138.5)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
 		(uuid "d78d930c-e625-4f4b-9b17-d776ae664561")
+	)
+	(gr_line
+		(start 161.5 68)
+		(end 211 68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4fe79677-8f7b-4634-9874-cee1aed3bd73")
 	)
 	(gr_line
 		(start 180.25 69.5)
@@ -2318,8 +2345,19 @@
 		(layer "Edge.Cuts")
 		(uuid "eaaab2df-1367-4c76-9e53-28ae01147bed")
 	)
+	(gr_arc
+		(start 211 68)
+		(mid 214.535534 69.464466)
+		(end 216 73)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b76ee89e-4ee7-47fc-b925-a8a76e323ac4")
+	)
 	(gr_line
-		(start 216 68)
+		(start 216 73)
 		(end 216 78)
 		(stroke
 			(width 0.05)
@@ -2360,8 +2398,19 @@
 		(layer "Edge.Cuts")
 		(uuid "31355eca-8e07-48be-8c15-01562a7ac93d")
 	)
+	(gr_arc
+		(start 216 136.5)
+		(mid 215.414214 137.914214)
+		(end 214 138.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0baa0302-95f1-4cc7-9936-18b7f2332bd3")
+	)
 	(gr_line
-		(start 216 138.5)
+		(start 216 136.5)
 		(end 216 128.5)
 		(stroke
 			(width 0.05)
@@ -2369,6 +2418,12 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "18ca9d6d-b5ec-4ed5-80c2-7ce0464961db")
+	)
+	(group ""
+		(uuid "a3481fe4-480b-48db-8431-10780cbcdc9e")
+		(members "1f77434c-2ff3-4aec-a8f6-af37fe307050" "7732f4f3-ce1f-4272-a0b4-cfbe206a9c05"
+			"877adf56-44d0-4909-a49b-8e1843f1edf5" "eaaab2df-1367-4c76-9e53-28ae01147bed"
+		)
 	)
 	(embedded_fonts no)
 )
