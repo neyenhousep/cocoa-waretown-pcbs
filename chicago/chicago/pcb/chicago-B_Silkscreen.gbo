@@ -1,12 +1,12 @@
-%TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
-%TF.CreationDate,2026-12-17T12:16:51-05:00*%
-%TF.ProjectId,chicago,63686963-6167-46f2-9e6b-696361645f70,rev?*%
-%TF.SameCoordinates,Original*%
-%TF.FileFunction,Legend,Bot*%
-%TF.FilePolarity,Positive*%
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*
+G04 #@! TF.CreationDate,2026-12-17T14:23:41-05:00*
+G04 #@! TF.ProjectId,chicago,63686963-6167-46f2-9e6b-696361645f70,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Legend,Bot*
+G04 #@! TF.FilePolarity,Positive*
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.3) date 2026-12-17 12:16:51*
+G04 Created by KiCad (PCBNEW 10.0.3) date 2026-12-17 14:23:41*
 %MOMM*%
 %LPD*%
 G01*
@@ -3129,7 +3129,6 @@ X128132274Y-83911317D01*
 X128207533Y-83921488D01*
 G37*
 D13*
-%TO.C,G\u002A\u002A\u002A*%
 G36*
 X114557625Y-127447543D02*
 G01*
@@ -147081,5 +147080,4 @@ X176234890Y-75236649D01*
 X176252906Y-75234482D01*
 X176262266Y-75235282D01*
 G37*
-%TD*%
 M02*
