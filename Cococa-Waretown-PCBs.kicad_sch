@@ -1402,7 +1402,7 @@
 		(at 140.97 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7aedc597-86d9-45cb-9209-87e08117306f")
+		(uuid "0a0047fa-ea19-4a3a-bdd2-224ae76c8e10")
 	)
 	(no_connect
 		(at 143.51 88.9)
@@ -1420,13 +1420,23 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 71.12) (xy 158.75 71.12)
+			(xy 157.48 101.6) (xy 170.18 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4e3cdaec-a8c2-4220-a2d8-103f21abd83c")
+		(uuid "37bfd4cb-d5e6-491b-872e-7a7665c92d6e")
+	)
+	(wire
+		(pts
+			(xy 138.43 71.12) (xy 140.97 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46958476-d7a5-4d84-acc9-c7f9fee8a95d")
 	)
 	(wire
 		(pts
@@ -1437,6 +1447,26 @@
 			(type default)
 		)
 		(uuid "6a529cfb-51f8-489f-bb3b-d502f93a453e")
+	)
+	(wire
+		(pts
+			(xy 128.27 71.12) (xy 124.46 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f64f029-27a0-459e-b9bb-a120ff7f96ab")
+	)
+	(wire
+		(pts
+			(xy 158.75 71.12) (xy 154.94 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "762356f1-3854-469a-a40b-40f6b7e5ae58")
 	)
 	(wire
 		(pts
@@ -1500,13 +1530,13 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 71.12) (xy 128.27 71.12)
+			(xy 140.97 71.12) (xy 144.78 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad024fcf-49f8-4ed6-b861-04ebde7b3490")
+		(uuid "c2dfa901-9322-4cef-850b-ed42eaa3246e")
 	)
 	(wire
 		(pts
@@ -1540,16 +1570,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 71.12) (xy 140.97 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de0174e6-b265-413d-8f68-c0d88271c2d4")
-	)
-	(wire
-		(pts
 			(xy 140.97 88.9) (xy 140.97 101.6)
 		)
 		(stroke
@@ -1557,16 +1577,6 @@
 			(type default)
 		)
 		(uuid "f2bfcfe1-d585-4498-b103-7fd0f8a13873")
-	)
-	(wire
-		(pts
-			(xy 140.97 71.12) (xy 144.78 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd866f74-3d8d-42c6-86cf-cf7c0598fb44")
 	)
 	(wire
 		(pts
@@ -1580,8 +1590,7 @@
 	)
 	(symbol
 		(lib_id "EASYEDA2KICAD:333-2SYGD_S530-E2-L")
-		(at 133.35 72.39 0)
-		(mirror x)
+		(at 149.86 72.39 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1589,9 +1598,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "0db351ef-36ce-43fb-949c-709d2f0a499a")
 		(property "Reference" "LED2"
-			(at 133.86 64.77 0)
+			(at 149.35 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1601,7 +1611,7 @@
 			)
 		)
 		(property "Value" "333-2SYGD/S530-E2-L"
-			(at 133.86 67.31 0)
+			(at 149.35 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1611,7 +1621,7 @@
 			)
 		)
 		(property "Footprint" "EASYEDA2KICAD:LED-TH_BD5.0-P2.54-FD"
-			(at 133.35 63.5 0)
+			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1622,7 +1632,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_green_C99697.html"
-			(at 133.35 60.96 0)
+			(at 149.86 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1633,7 +1643,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 72.39 0)
+			(at 149.86 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1644,7 +1654,7 @@
 			)
 		)
 		(property "Manufacturer" "EVERLIGHT(亿光)"
-			(at 133.35 58.42 0)
+			(at 149.86 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1655,7 +1665,7 @@
 			)
 		)
 		(property "MPN" "333-2SYGD/S530-E2-L"
-			(at 133.35 55.88 0)
+			(at 149.86 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1666,7 +1676,7 @@
 			)
 		)
 		(property "LCSC Part" "C99697"
-			(at 133.35 53.34 0)
+			(at 149.86 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2048,8 +2058,7 @@
 	)
 	(symbol
 		(lib_id "EASYEDA2KICAD:L-513ID")
-		(at 149.86 72.39 0)
-		(mirror x)
+		(at 133.35 72.39 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2057,9 +2066,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "ddf68cfa-66a5-458c-aeba-8b9ab369ee5a")
 		(property "Reference" "LED1"
-			(at 149.1 64.77 0)
+			(at 134.11 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2069,7 +2079,7 @@
 			)
 		)
 		(property "Value" "L-513ID"
-			(at 149.1 67.31 0)
+			(at 134.11 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2079,7 +2089,7 @@
 			)
 		)
 		(property "Footprint" "EASYEDA2KICAD:LED-TH_BD5.9-P2.54-FD-1"
-			(at 149.86 63.5 0)
+			(at 133.35 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2090,7 +2100,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2895168.pdf"
-			(at 149.86 60.96 0)
+			(at 133.35 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2101,7 +2111,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 72.39 0)
+			(at 133.35 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2112,7 +2122,7 @@
 			)
 		)
 		(property "Manufacturer" "PARALIGHT(光鼎)"
-			(at 149.86 58.42 0)
+			(at 133.35 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2123,7 +2133,7 @@
 			)
 		)
 		(property "MPN" "L-513ID"
-			(at 149.86 55.88 0)
+			(at 133.35 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2134,7 +2144,7 @@
 			)
 		)
 		(property "LCSC Part" "C2895168"
-			(at 149.86 53.34 0)
+			(at 133.35 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
